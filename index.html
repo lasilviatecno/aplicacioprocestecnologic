@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tecnologia, Equitat i Ecosistemes d'Aprenentatge</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="capcalera">
+  <h1>Tecnologia, Equitat i Ecosistemes d'Aprenentatge</h1>
+  <p>Anàlisi de dades socioeconòmiques i avaluació crítica d'estratègies ambientals. Silvia Mejías</p>
+</header>
+
+<nav class="menu">
+  <a href="#inici">Repte</a>
+  <a href="#idea">Idea i recerca</a>
+  <a href="#disseny">Disseny</a>
+  <a href="#construccio">Simulació</a>
+  <a href="#rubrica">Rúbrica</a>
+</nav>
+
+<main>
+
+  <section id="inici">
+    <span class="fase-etiqueta">1. Detecció de la necessitat</span>
+    <h2>El repte del barri</h2>
+    <p class="intro-seccio">Al barri es genera contaminació per una gestió de residus poc sostenible (abocador tradicional). El repte s'agreuja perquè una part de les famílies té renda baixa i no pot assumir el cost d'alternatives més cares sense suport.</p>
+    <div class="dades-grid">
+      <div class="dada-card">
+        <div class="valor" id="valorRendaBaixa">32%</div>
+        <div class="etiqueta">Famílies amb renda baixa al barri (dada aproximada)</div>
+      </div>
+      <div class="dada-card">
+        <div class="valor">2</div>
+        <div class="etiqueta">Estratègies a comparar</div>
+      </div>
+      <div class="dada-card">
+        <div class="valor">3</div>
+        <div class="etiqueta">Fitxers del projecte: index.html, style.css, script.js</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="idea">
+    <span class="fase-etiqueta">2. Idea i recerca</span>
+    <h2>Dues estratègies possibles</h2>
+    <p class="intro-seccio">Es comparen mantenir l'abocador tradicional o implantar un compostatge comunitari. Es recull una dada real aproximada del barri (percentatge de famílies amb renda baixa) per no deixar l'equitat social fora de l'anàlisi.</p>
+    <div class="card">
+      <strong>Abocador tradicional:</strong> millora ambiental baixa, cost d'accés alt.<br>
+      <strong>Compostatge comunitari:</strong> millora ambiental alta, cost d'accés inicial variable segons el suport a famílies vulnerables.
+    </div>
+  </section>
+
+  <section id="disseny">
+    <span class="fase-etiqueta">3. Disseny i planificació</span>
+    <h2>Una petita aplicació web</h2>
+    <p class="intro-seccio">L'aplicació (HTML + JavaScript) calcula, per a cada estratègia, la millora ambiental esperada i el cost d'accés, tenint en compte el percentatge de famílies vulnerables, i ho mostra en una taula i un gràfic de barres. En triar HTML i JavaScript enlloc de Python, l'aplicació s'executa directament al navegador i es pot publicar com una pàgina web gratuïta amb GitHub Pages, sense servidor ni instal·lacions.</p>
+  </section>
+
+  <section id="construccio">
+    <span class="fase-etiqueta">4. Construcció</span>
+    <h2>Simulador d'impacte ambiental</h2>
+    <p class="intro-seccio">Tria una estratègia, ajusta el percentatge de famílies amb renda baixa si cal, i executa la simulació. Pots repetir-la diverses vegades per comparar resultats.</p>
+
+    <div class="quiz-box">
+      <div class="camp">
+        <label for="estrategia">Estratègia</label>
+        <select id="estrategia">
+          <option value="Compostatge comunitari">Compostatge comunitari</option>
+          <option value="Abocador tradicional">Abocador tradicional</option>
+        </select>
+      </div>
+      <div class="camp">
+        <label for="percentatgeRendaBaixa">Famílies amb renda baixa (%)</label>
+        <input type="number" id="percentatgeRendaBaixa" min="0" max="100" value="32">
+      </div>
+      <div class="botons-fila">
+        <button class="btn-seguent" id="btnSimular">Executar simulació</button>
+        <button class="btn-reiniciar" id="btnReiniciar">Reiniciar resultats</button>
+      </div>
+
+      <table class="resultats" id="taulaResultats">
+        <thead>
+          <tr><th>#</th><th>Estratègia</th><th>Millora ambiental (%)</th><th>Cost d'accés</th></tr>
+        </thead>
+        <tbody id="cosTaula"></tbody>
+      </table>
+    </div>
+
+    <div class="grafic-caixa">
+      <canvas id="graficResultats" height="220"></canvas>
+    </div>
+  </section>
+
+  <section id="rubrica">
+    <span class="fase-etiqueta">Rúbrica</span>
+    <h2>Rúbrica d'avaluació orientativa</h2>
+    <table class="rubrica">
+      <thead>
+        <tr><th>Criteri</th><th>Què s'observa</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Detecció de la necessitat</td><td>El problema es formula amb dades del territori, no de manera genèrica</td></tr>
+        <tr><td>Equitat social</td><td>El model incorpora explícitament la variable de renda baixa, no la deixa fora</td></tr>
+        <tr><td>Disseny i construcció</td><td>El codi funciona, es pot executar i mostra els resultats amb claredat</td></tr>
+        <tr><td>Interacció crítica amb la IA</td><td>L'estudiant contrasta, matisa o qüestiona la resposta de la IA, no la copia literalment</td></tr>
+        <tr><td>Comunicació i publicació</td><td>El resultat és accessible mitjançant un enllaç, sense que calgui instal·lar res</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+</main>
+
+<footer>
+  Tecnologia, Equitat i Ecosistemes d'Aprenentatge · Silvia Mejías
+</footer>
+
+<script src="script.js"></script>
+
+</b

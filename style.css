@@ -1,0 +1,203 @@
+/* ==========================================================================
+   Tecnologia, Equitat i Ecosistemes d'Aprenentatge — estil
+   Basat en la paleta i l'estructura de "El Procés Tecnològic Pas a Pas"
+   (https://lasilviatecno.github.io/proces-tecnologic-pas-a-pas/)
+   ========================================================================== */
+:root {
+  --c-necessitat: #4A7FC1;
+  --c-idea: #3D8BC7;
+  --c-disseny: #1D6FA5;
+  --c-construccio: #0B2E4F;
+  --bg: #F5F9FC;
+  --text: #1B2A3A;
+  --text-suau: #55708A;
+  --card-bg: #FFFFFF;
+  --ok: #1D6FA5;
+  --error: #B23A48;
+  --radi: 14px;
+  --ombra: 0 4px 14px rgba(11, 46, 79, 0.10);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Verdana, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header.capcalera {
+  background: linear-gradient(120deg, var(--c-construccio), var(--c-disseny));
+  color: #fff;
+  padding: 2.5rem 1.5rem 2rem;
+  text-align: center;
+}
+
+header.capcalera h1 { margin: 0 0 0.4rem; font-size: 2rem; }
+header.capcalera p { margin: 0; opacity: 0.9; font-size: 1.05rem; }
+
+nav.menu {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 0.6rem;
+  box-shadow: var(--ombra);
+}
+
+nav.menu a {
+  color: var(--text);
+  text-decoration: none;
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+nav.menu a:hover { background: var(--bg); }
+
+main { max-width: 980px; margin: 0 auto; padding: 0 1.2rem; }
+
+section { padding: 3rem 0; border-bottom: 1px solid #eee; }
+section:last-of-type { border-bottom: none; }
+
+section .fase-etiqueta {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #fff;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  margin-bottom: 0.8rem;
+}
+
+section h2 { font-size: 1.6rem; margin: 0 0 0.3rem; }
+section .intro-seccio { color: var(--text-suau); margin-top: 0; margin-bottom: 1.8rem; }
+
+#inici .fase-etiqueta, #inici { border-left: 6px solid var(--c-necessitat); padding-left: 1.2rem; }
+#idea .fase-etiqueta, #idea { border-left: 6px solid var(--c-idea); padding-left: 1.2rem; }
+#disseny .fase-etiqueta, #disseny { border-left: 6px solid var(--c-disseny); padding-left: 1.2rem; }
+#construccio .fase-etiqueta, #construccio { border-left: 6px solid var(--c-construccio); padding-left: 1.2rem; }
+
+#inici .fase-etiqueta { background: var(--c-necessitat); }
+#idea .fase-etiqueta { background: var(--c-idea); }
+#disseny .fase-etiqueta { background: var(--c-disseny); }
+#construccio .fase-etiqueta { background: var(--c-construccio); }
+
+.card {
+  background: var(--card-bg);
+  border-radius: var(--radi);
+  box-shadow: var(--ombra);
+  padding: 1.4rem 1.6rem;
+  margin-bottom: 1.2rem;
+}
+
+.dades-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.dada-card {
+  background: var(--card-bg);
+  border-radius: var(--radi);
+  box-shadow: var(--ombra);
+  border-top: 6px solid var(--c-necessitat);
+  padding: 1.1rem 1.2rem;
+}
+.dada-card .valor { font-size: 1.5rem; font-weight: 800; color: var(--c-disseny); }
+.dada-card .etiqueta { font-size: 0.85rem; color: var(--text-suau); }
+
+.quiz-box {
+  background: var(--card-bg);
+  border-radius: var(--radi);
+  box-shadow: var(--ombra);
+  padding: 1.6rem;
+}
+
+.camp {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+  max-width: 360px;
+}
+.camp label { font-weight: 700; font-size: 0.92rem; }
+.camp input, .camp select {
+  padding: 0.6rem 0.7rem;
+  border: 2px solid #C9DCEB;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.botons-fila { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 0.4rem; }
+
+.btn-seguent, .btn-reiniciar {
+  background: var(--c-construccio);
+  color: #fff;
+  border: none;
+  padding: 0.65rem 1.4rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+.btn-seguent:hover, .btn-reiniciar:hover { opacity: 0.9; }
+.btn-reiniciar { background: var(--error); }
+
+table.resultats {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.4rem;
+  font-size: 0.92rem;
+}
+table.resultats th, table.resultats td {
+  text-align: left;
+  padding: 0.55rem 0.7rem;
+  border-bottom: 1px solid #E3EEF6;
+}
+table.resultats th { color: var(--text-suau); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.03em; }
+table.resultats tr:last-child td { border-bottom: none; }
+
+.grafic-caixa {
+  background: var(--card-bg);
+  border-radius: var(--radi);
+  box-shadow: var(--ombra);
+  padding: 1.4rem;
+  margin-top: 1.4rem;
+  max-width: 640px;
+}
+
+.rubrica {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card-bg);
+  border-radius: var(--radi);
+  overflow: hidden;
+  box-shadow: var(--ombra);
+  font-size: 0.92rem;
+}
+.rubrica th, .rubrica td { padding: 0.7rem 0.9rem; text-align: left; border-bottom: 1px solid #E3EEF6; }
+.rubrica th { background: var(--c-construccio); color: #fff; }
+.rubrica tr:last-child td { border-bottom: none; }
+
+footer {
+  text-align: center;
+  padding: 1.6rem;
+  color: var(--text-suau);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 600px) {
+  header.capcalera h1 { font-size: 1.5rem; }
+  section { padding: 2rem 0; }
+}
